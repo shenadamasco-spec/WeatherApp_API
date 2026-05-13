@@ -1,5 +1,5 @@
 <?php
-$apiKey = "";//Your API key here
+$apiKey = "bdce9b0fa4c962b101fdb2c67f42e6a3";//Your API key here
 $lat = 9.82;
 $lon = 110.83;
 $city = "Puerto Princesa";
